@@ -1,0 +1,113 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+header {
+    background: #00162b;
+    color: white;
+    padding: 20px;
+    height: 7rem;
+    border-bottom: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+main {
+    padding: 16px;
+    margin: 0 auto;
+    max-width: 900px;
+}
+
+section {
+    margin-bottom: 40px;
+}
+
+.titulo-site {
+    font-size: 2.2rem;
+    font-weight: 900;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+
+    background: linear-gradient(180deg,
+            #ae1c28 0%,
+            #ae1c28 33%,
+            #ffffff 33%,
+            #ffffff 66%,
+            #21468b 66%,
+            #21468b 100%);
+
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+footer {
+    padding: 16px;
+    border-top: 1 px solid #ddd;
+    text-align: center;
+}
+
+nav a {
+    margin-right: 12px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 10px;
+    border-radius: 6px;
+    position: relative;
+    padding-bottom: 8px;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 3px;
+    background: #d90429;
+    transition: width 0.3s ease;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 4rem;
+}
+
+.logo-area img {
+    height: 72px;
+}
+
+#hero {
+    background: #00162b;
+    color: white;
+    border-radius: 12px;
+    margin-bottom: 40px;
+    text-align: center;
+    padding: 40px 20px;
+    box-shadow: 0 0 20px rgba(217, 4, 41, 0.25);
+}
+
+#hero img {
+    width: 820px;
+    border-radius: 12px;
+}
+
+#hero h2 {
+    color: #ffffff;
+}
+
+#hero p {
+    color: #f9c80e;
+}
